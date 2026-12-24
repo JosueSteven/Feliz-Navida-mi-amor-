@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi bebesota preciosa ❤️ Feliz Navidad</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Archivo CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Luces de Navidad superiores -->
+    <ul class="christmas-lights">
+        <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+    </ul>
+
+    <!-- Control de Audio -->
+    <button class="music-control" id="musicBtn" title="Música">
+        <i class="fas fa-volume-mute"></i>
+    </button>
+    <audio id="bgMusic" loop>
+        <!-- Tu propia canción local -->
+        <source src="Música Navideña Instrumental 🎁 Música de Navidad Relajante 🔔 Villancicos Instrumentales Mix - Live your Dreams.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Contenedor para la nieve cayendo -->
+    <div class="snowflakes" id="snowContainer"></div>
+
+    <div class="container">
+
+        <!-- ================= PANTALLA 1: CUENTA REGRESIVA ================= -->
+        <div class="countdown-view" id="countdownScreen">
+            <h1>Se abrirá el regalo en Navidad ✨</h1>
+            <p class="subtitle">A las 12:00 de la noche al comenzar el 25 de diciembre<br>se revelará un detalle hecho con todo mi corazón.</p>
+            
+            <div class="gift-wrapper" id="giftBoxTrigger">
+                <div class="gift-box">
+                    <div class="gift-bow"></div>
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                </div>
+            </div>
+
+            <div class="timer-container" id="countdownTimer">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <label>Días</label>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <label>Horas</label>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <label>Min.</label>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <label>Seg.</label>
+                </div>
+            </div>
+
+            <div class="status-badge" id="statusMessage">
+                <i class="fas fa-lock"></i> Guardando la sorpresa con mucho amor...
+            </div>
+        </div>
+
+        <!-- ================= PANTALLA 2: CARTAS INTERACTIVAS ================= -->
+        <div class="cards-view" id="cardsScreen">
+
+            <!-- CARTA 1: Agradecimiento Inicial -->
+            <div class="letter-card active" id="card1">
+                <div class="card-header">
+                    <h2>Mi amor bello precioso mi corazoncito... ❤️</h2>
+                    <div class="heart-divider"><i class="fas fa-heart"></i></div>
+                </div>
+                <div class="card-body">
+                    <!-- FOTO CARTA 1 -->
+                    <div class="memory-image-container">
+                        <img src="xd.jpeg" alt="Nosotros juntos" class="memory-image">
+                    </div>
+                    
+<p>Mi vida, gracias por estar conmigo, mi amor. Eres todo, todo para mí. Agradezco a Diosito que me haya puesto una niña tan preciosa, tan cariñosa que amo. Gracias por estar a mi lado en este año, por aguantar los enojos que te hago, mamotito, las veces que te pongo triste. Yo no te quiero poner triste, te quiero hacer muy feliz, mi amor. Gracias por tus risas que me has alegrado los días, mi amor. Gracias por cada abrazo que nos hemos dado, cada besito, cada cosa que hemos hecho juntos, mi amor. Te agradezco tanto, mi vida preciosa, por todas las lindas cosas que hemos hecho. Mamosito bello precioso, te amo con toda mi vida y con todo mi corazón. <span class="highlight-love">Te amo demasiado, mamochito, y feliz Navidad, corazoncito de mi vida.</span></p>
+                </div>
+                <div class="card-footer">
+                    <div></div>
+                    <button class="btn-nav btn-next" onclick="nextCard(1)">
+                        Siguiente <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="page-indicator">1 de 4</div>
+            </div>
+
+            <!-- CARTA 2: El recuerdo de la piscina -->
+            <div class="letter-card" id="card2">
+                <div class="card-header">
+                    <h2>Nuestro momento favorito ✨</h2>
+                    <div class="heart-divider"><i class="fas fa-heart"></i></div>
+                </div>
+                <div class="card-body">
+                    <!-- FOTO CARTA 2 (PISCINA) -->
+                    <div class="memory-image-container">
+                        <img src="zzz.jpeg" alt="Primer día en la piscina juntos" class="memory-image">
+                    </div>
+                    
+<p>Mi amor, bello y precioso, te amo demasiado con todo mi corazón. Este es un recuerdo muy preciado para mí, mamuchito, porque fue la primera vez que fuimos a una piscina. Me sentí muy feliz: nos tomamos una fotito y nos reímos muchísimo, mi corazoncito amoroso. Por eso quiero estar contigo para siempre.</p>
+<p>Ojalá muy pronto, en vez de la piscina, podamos ir a la playa o a la sierra, aunque sé que la playa te da un poco de temor por las olas y que la sierra no te agrada tanto, mamuchito bello. Mi chiquita amorosa, te amo con toda mi vida y con todo mi ser; osita preciosa, quiero siempre estar contigo y hacerte muy feliz.</p>
+<p>Me encantaría formar nuestra familia y tener nuestros hijitos viajando por todo el Ecuador, y después conocer otros lugares del mundo, aunque tú digas que solo te gustaría vivir en Colombia. <span class="highlight-love">Te amo como no te imaginas, osita bella, con toda mi vida y con todo mi corazón. Te amo mucho, mucho, mamotito.</span></p>
+                </div>
+                <div class="card-footer">
+                    <button class="btn-nav btn-prev" onclick="prevCard(2)">
+                        <i class="fas fa-chevron-left"></i> Atrás
+                    </button>
+                    <button class="btn-nav btn-next" onclick="nextCard(2)">
+                        Siguiente <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="page-indicator">2 de 4</div>
+            </div>
+
+            <!-- CARTA 3: Lo que amo de ti -->
+            <div class="letter-card" id="card3">
+                <div class="card-header">
+                    <h2>Lo que te hace única, mi amor... ❤️</h2>
+                    <div class="heart-divider"><i class="fas fa-heart"></i></div>
+                </div>
+                <div class="card-body">
+                    <!-- FOTO CARTA 3 -->
+                    <div class="memory-image-container">
+                        <img src="WhatsApp Image 2026-12-24 at d.jpeg" alt="Tus sonrisas y momentos" class="memory-image">
+                    </div>
+                    
+                    <p>Amorcito bello y precioso, mi corazoncito hermoso. La verdad tengo una suerte increíble de tenerte, mi amor. Me encantas cuando te ríes y me encanta hacer tantas cosas contigo: cuando me abrazas, me das muchos besitos y me dices que me amas. Me gusta hacerte muy feliz; no me gusta verte triste ni enojada porque siento que le estoy fallando al amor de mi vida, a la mujer que muy pronto vivirá conmigo, con quien tendré una casita y construiremos bastantes cosas juntos.</p>
+<p>En serio, Lissette , yo te amo mucho, como no te imaginas. Me encanta compartir tantos momentos contigo: ver películas, ver series, jugar o simplemente estar muy juntitos, mamochito. Me gusta pasar muchísimo tiempo a tu lado, porque la verdad no puedo estar sin ti.</p>
+<p>Te amo demasiado, Lissette  Fernanda Arévalo Goya. No me quiero alejar de ti, bebecita preciosa; quiero seguir contigo todas las Navidades y todos los años que vengan, porque siempre vamos a estar juntos. <span class="highlight-love">Te amo mucho, mucho, mamochito.</span></p>
+                </div>
+                <div class="card-footer">
+                    <button class="btn-nav btn-prev" onclick="prevCard(3)">
+                        <i class="fas fa-chevron-left"></i> Atrás
+                    </button>
+                    <button class="btn-nav btn-next" onclick="nextCard(3)">
+                        Siguiente <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="page-indicator">3 de 4</div>
+            </div>
+
+            <!-- CARTA 4: Promesa y Feliz Navidad -->
+            <div class="letter-card" id="card4">
+                <div class="card-header">
+                    <h2>Para siempre juntos, mi vida ✨</h2>
+                    <div class="heart-divider"><i class="fas fa-heart"></i></div>
+                </div>
+                <div class="card-body">
+                    <!-- FOTO CARTA 4 -->
+                    <div class="memory-image-container">
+                        <img src="WhatsApp Image 2026-12-24 at 10.16.16d.jpeg" alt="Nuestro futuro juntos" class="memory-image">
+                    </div>
+                    
+                    <p>Pido a Diosito que siempre te cuide y te proteja, mi amor, mamochito. Mi vida preciosa, mi corazoncito de melón, también le pido que sigamos aprendiendo bastantes cosas juntos. Perdona si te digo a veces "te amo" bastante o mucho, es que de verdad te amo demasiado.</p>
+<p>Estoy muy agradecido de que seas mi novia, mi futura esposa, mi amor y mi vida entera. Eres una cosita muy importante para mí, la dueña de mi corazón y de mi vida, bebesota preciosa.</p>
+<p>Mamochito, que esta Navidad esté llena de bendiciones para ti y para mí, que sigamos muy unidos para siempre y que nuestro amor siempre nos abrigue. <span class="highlight-love">Te amo con todo mi corazón y con toda mi vida, Lissette. ¡Feliz Navidad, mamochito!</span></p>
+                </div>
+                <div class="card-footer">
+                    <button class="btn-nav btn-prev" onclick="prevCard(4)">
+                        <i class="fas fa-chevron-left"></i> Atrás
+                    </button>
+                    <button class="btn-nav btn-center" onclick="resetCards()">
+                        <i class="fas fa-rotate-right"></i> Leer de nuevo
+                    </button>
+                </div>
+                <div class="page-indicator">4 de 4</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Archivo JS Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
